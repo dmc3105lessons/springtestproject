@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:sqlite:./data.db
+    driver-class-name: org.sqlite.JDBC
+    username:
+    password:
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8080
+
