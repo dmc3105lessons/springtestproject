@@ -1,6 +1,6 @@
-package ru.dmc3105.sprinttestproject.data;
+package ru.dmc3105.sprinttestproject.domain.repository.user;
 
-import ru.dmc3105.sprinttestproject.model.User;
+import ru.dmc3105.sprinttestproject.domain.model.user.User;
 
 import java.util.List;
 

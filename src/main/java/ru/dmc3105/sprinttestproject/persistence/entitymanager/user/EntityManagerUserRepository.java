@@ -1,11 +1,12 @@
-package ru.dmc3105.sprinttestproject.data;
+package ru.dmc3105.sprinttestproject.persistence.entitymanager.user;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
-import ru.dmc3105.sprinttestproject.model.User;
+import ru.dmc3105.sprinttestproject.domain.model.user.User;
+import ru.dmc3105.sprinttestproject.domain.repository.user.UserRepository;
 
 import java.util.List;
 

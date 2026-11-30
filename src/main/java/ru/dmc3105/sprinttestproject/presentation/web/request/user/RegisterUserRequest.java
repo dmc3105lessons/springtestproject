@@ -1,4 +1,4 @@
-package ru.dmc3105.sprinttestproject.request;
+package ru.dmc3105.sprinttestproject.presentation.web.request.user;
 
 public record RegisterUserRequest(
         String name,

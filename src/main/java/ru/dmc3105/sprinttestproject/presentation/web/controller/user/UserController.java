@@ -1,12 +1,11 @@
-package ru.dmc3105.sprinttestproject.controller;
+package ru.dmc3105.sprinttestproject.presentation.web.controller.user;
 
 import org.springframework.web.bind.annotation.*;
-import ru.dmc3105.sprinttestproject.data.JpaUserRepository;
-import ru.dmc3105.sprinttestproject.data.UserRepository;
-import ru.dmc3105.sprinttestproject.model.User;
-import ru.dmc3105.sprinttestproject.request.RegisterUserRequest;
-import ru.dmc3105.sprinttestproject.request.UpdateUserRequest;
-import ru.dmc3105.sprinttestproject.response.UserResponse;
+import ru.dmc3105.sprinttestproject.domain.repository.user.UserRepository;
+import ru.dmc3105.sprinttestproject.domain.model.user.User;
+import ru.dmc3105.sprinttestproject.presentation.web.request.user.RegisterUserRequest;
+import ru.dmc3105.sprinttestproject.presentation.web.request.user.UpdateUserRequest;
+import ru.dmc3105.sprinttestproject.presentation.web.response.user.UserResponse;
 
 import java.util.List;
 import java.util.Map;
