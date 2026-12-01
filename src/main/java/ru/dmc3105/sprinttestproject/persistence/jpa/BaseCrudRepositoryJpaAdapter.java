@@ -7,8 +7,8 @@ import ru.dmc3105.sprinttestproject.domain.repository.CrudRepository;
 import java.util.List;
 
 @AllArgsConstructor
-public abstract class JpaCrudRepositoryAdapter<T, K> implements CrudRepository<T, K> {
-    private JpaRepository<T,K> repository;
+public abstract class BaseCrudRepositoryJpaAdapter<T, K> implements CrudRepository<T, K> {
+    protected JpaRepository<T,K> repository;
 
     @Override
     public void delete(T model) {

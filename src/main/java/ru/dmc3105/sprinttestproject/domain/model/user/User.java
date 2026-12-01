@@ -2,15 +2,16 @@ package ru.dmc3105.sprinttestproject.domain.model.user;
 
 import jakarta.persistence.*;
 import lombok.*;
-import ru.dmc3105.sprinttestproject.domain.model.Post;
+import ru.dmc3105.sprinttestproject.domain.model.post.Post;
 
 import java.util.ArrayList;
 import java.util.List;
 
-@AllArgsConstructor
+@Getter
+@Setter
 @NoArgsConstructor
+@AllArgsConstructor
 @Builder
-@Data
 @Entity
 public class User {
     @Id
