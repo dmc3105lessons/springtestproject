@@ -36,7 +36,7 @@ public class UserController {
                 .age(request.age())
                 .build();
 
-        repository.save(user);
+        repository.persist(user);
         return UserResponse.of(user);
     }
 
@@ -45,7 +45,7 @@ public class UserController {
         var userToUpdate = repository.getById(request.id());
         userToUpdate.setName(request.name());
         userToUpdate.setAge(request.age());
-        repository.save(userToUpdate);
+        repository.update(userToUpdate);
         return UserResponse.of(userToUpdate);
     }
 
